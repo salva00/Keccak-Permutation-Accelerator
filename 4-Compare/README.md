@@ -1,8 +1,6 @@
 # Experiments
 This directory contains the following files:
-- `bench_compare_bm_acc.py`: Python script that plots the means of the two experiments as histograms.
-
-- `bench_compare.py`: Python script that plots the means of the two experiments as histograms (for the Keccak algorithm run on a standard PC).
+- `bench_compare_bm_acc.py`: Python script that plots the means of the experiments as histograms.
 
 - `data_files/`: Contains the data generated for each architecture:
     - `c_data.csv`: Data from a run of the vanilla Keccak algorithm on a general-purpose computer (Intel Core Ultra 5 235U, no dedicated GPU).
